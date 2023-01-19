@@ -1,1 +1,0 @@
-https://classmate.wiki/
